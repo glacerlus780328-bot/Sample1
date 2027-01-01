@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Meadow — A Rabbit Garden</title>
+<style>
+:root{--ink:#3d493d;--sage:#83977b;--cream:#fffaf0;--pink:#e9b8b0;--gold:#e8c77d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;background:#fffdf7}
+.brand{font-size:1.45rem;letter-spacing:.08em;font-weight:bold}
+nav a{color:var(--ink);text-decoration:none;margin-left:25px;font:600 .85rem Arial,sans-serif}
+.hero{min-height:600px;padding:70px 8%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;background:linear-gradient(135deg,#f5eee0,#e9efe2)}
+.eyebrow{font:700 .75rem Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7a8c70}
+h1{font-size:clamp(3.4rem,7vw,6.5rem);line-height:.92;margin:20px 0;color:#455744;font-weight:normal}
+.hero p{font:1.05rem/1.8 Arial,sans-serif;max-width:440px;color:#647060}
+.button{display:inline-block;margin-top:18px;padding:14px 23px;border-radius:30px;background:#6f8468;color:white;text-decoration:none;font:600 .85rem Arial,sans-serif}
+.art{display:flex;justify-content:center;align-items:center;min-height:380px}
+.rabbit-scene{width:min(100%,470px);filter:drop-shadow(0 22px 20px #7b86652a)}
+.section{padding:85px 8%;text-align:center}
+.section h2{font-size:2.7rem;font-weight:normal;margin:12px 0}
+.section-intro{font:1rem/1.7 Arial,sans-serif;color:#788071;max-width:570px;margin:0 auto 38px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}
+.card{background:#fffdf8;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #5260470d}
+.card-art{height:210px;display:grid;place-items:center;background:#e9efe2}
+.card:nth-child(2) .card-art{background:#f4e8df}.card:nth-child(3) .card-art{background:#f1ecd9}
+.card-art svg{width:155px;height:155px}
+.card-copy{padding:22px}.card h3{font-size:1.35rem;font-weight:normal;margin:0 0 9px}
+.card p{font: .9rem/1.65 Arial,sans-serif;color:#788071;margin:0}
+.note{background:#e9efe2;padding:65px 8%;text-align:center}
+.note p{max-width:650px;margin:15px auto 0;font-size:1.45rem;line-height:1.55;color:#56664f}
+footer{padding:25px;text-align:center;font: .8rem Arial,sans-serif;color:#899184;background:#fffdf7}
+@media(max-width:720px){header{padding:18px 6%}nav a{margin-left:12px;font-size:.75rem}.hero{grid-template-columns:1fr;padding:60px 7% 35px;text-align:center}.hero p{margin-left:auto;margin-right:auto}.art{min-height:270px}.cards{grid-template-columns:1fr}.section{padding:65px 7%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">LITTLE MEADOW</div>
+  <nav><a href="#about">Our world</a><a href="#friends">Meet the rabbits</a></nav>
+</header>
+<main>
+<section class="hero" id="about">
+  <div>
+    <div class="eyebrow">A little place to slow down</div>
+    <h1>Welcome to<br>the meadow.</h1>
+    <p>A gentle corner of the internet filled with curious noses, soft paws, clover patches, and the quiet magic of rabbit life.</p>
+    <a class="button" href="#friends">Explore the meadow</a>
+  </div>
+  <div class="art">
+    <svg class="rabbit-scene" viewBox="0 0 500 430" role="img" aria-label="Illustration of a cream-colored rabbit sitting in a flower meadow">
+      <ellipse cx="250" cy="380" rx="190" ry="24" fill="#cbd5bd"/>
+      <path d="M65 365 Q115 285 165 350 Q215 280 265 350 Q325 275 370 350 Q415 300 445 365Z" fill="#9eaf8e"/>
+      <path d="M190 188 C160 100 175 20 213 32 C246 42 232 140 237 185Z" fill="#f2e5d0" stroke="#b8a994" stroke-width="4"/>
+      <path d="M270 185 C260 90 300 28 328 51 C353 74 306 155 301 194Z" fill="#f2e5d0" stroke="#b8a994" stroke-width="4"/>
+      <path d="M198 170 C187 105 193 61 211 61 C226 63 220 137 228 174Z" fill="#e7b8b1"/>
+      <path d="M285 173 C287 111 310 72 323 82 C336 94 302 151 296 178Z" fill="#e7b8b1"/>
+      <ellipse cx="251" cy="270" rx="104" ry="112" fill="#f4e9d7" stroke="#b8a994" stroke-width="4"/>
+      <ellipse cx="250" cy="205" rx="82" ry="77" fill="#f4e9d7" stroke="#b8a994" stroke-width="4"/>
+      <ellipse cx="220" cy="207" rx="7" ry="9" fill="#4d5147"/><ellipse cx="280" cy="207" rx="7" ry="9" fill="#4d5147"/>
+      <path d="M244 225 Q250 218 256 225 Q250 237 244 225" fill="#d88e91"/>
+      <path d="M250 235 Q242 247 232 240 M250 235 Q258 247 268 240" fill="none" stroke="#8f746b" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="185" cy="305" rx="24" ry="17" fill="#fff8ed"/><ellipse cx="317" cy="305" rx="24" ry="17" fill="#fff8ed"/>
+      <circle cx="352" cy="326" r="23" fill="#fff8ed" stroke="#b8a994" stroke-width="3"/>
+      <g fill="#f0c5a9"><circle cx="166" cy="225" r="10"/><circle cx="333" cy="225" r="10"/></g>
+      <g stroke="#718667" stroke-width="4" stroke-linecap="round"><path d="M100 360l-8-45m8 45l18-35m270 35l-5-48m5 48l20-30"/></g>
+      <g fill="#e6b6ad"><circle cx="90" cy="311" r="8"/><circle cx="108" cy="307" r="8"/><circle cx="99" cy="296" r="8"/></g>
+      <g fill="#e5c878"><circle cx="390" cy="315" r="7"/><circle cx="405" cy="308" r="7"/><circle cx="398" cy="295" r="7"/></g>
+    </svg>
+  </div>
+</section>
+<section class="section" id="friends">
+  <div class="eyebrow">Small paws, big personalities</div>
+  <h2>Meet the meadow friends</h2>
+  <p class="section-intro">Every rabbit has their own little way of making an ordinary day feel special.</p>
+  <div class="cards">
+    <article class="card"><div class="card-art"><svg viewBox="0 0 160 160" aria-label="Illustration of a white rabbit"><path d="M55 67Q35 4 59 12Q79 18 72 66M88 66Q89 7 110 19Q128 33 101 72" fill="#fffaf0" stroke="#b8aa98" stroke-width="3"/><ellipse cx="80" cy="100" rx="48" ry="45" fill="#fffaf0" stroke="#b8aa98" stroke-width="3"/><circle cx="64" cy="95" r="4"/><circle cx="96" cy="95" r="4"/><path d="M76 106l8 0-4 7z" fill="#d99b9a"/></svg></div><div class="card-copy"><h3>Cloud</h3><p>A daydreamer who loves sunny naps and the softest patches of grass.</p></div></article>
+    <article class="card"><div class="card-art"><svg viewBox="0 0 160 160" aria-label="Illustration of a brown rabbit"><path d="M54 67Q31 7 55 13Q78 20 72 67M89 66Q91 7 112 20Q128 35 101 72" fill="#ad8060" stroke="#805d49" stroke-width="3"/><ellipse cx="80" cy="100" rx="48" ry="45" fill="#ad8060" stroke="#805d49" stroke-width="3"/><circle cx="64" cy="95" r="4" fill="#3d332d"/><circle cx="96" cy="95" r="4" fill="#3d332d"/><path d="M76 106l8 0-4 7z" fill="#e4aaa0"/></svg></div><div class="card-copy"><h3>Hazel</h3><p>A curious explorer, always first to investigate a rustling leaf.</p></div></article>
+    <article class="card"><div class="card-art"><svg viewBox="0 0 160 160" aria-label="Illustration of a gray rabbit"><path d="M54 67Q31 7 55 13Q78 20 72 67M89 66Q91 7 112 20Q128 35 101 72" fill="#a9ada6" stroke="#747c73" stroke-width="3"/><ellipse cx="80" cy="100" rx="48" ry="45" fill="#a9ada6" stroke="#747c73" stroke-width="3"/><circle cx="64" cy="95" r="4" fill="#3d433e"/><circle cx="96" cy="95" r="4" fill="#3d433e"/><path d="M76 106l8 0-4 7z" fill="#d99b9a"/></svg></div><div class="card-copy"><h3>Willow</h3><p>A gentle friend who prefers quiet company and fresh garden herbs.</p></div></article>
+  </div>
+</section>
+<section class="note"><div class="eyebrow">A meadow thought</div><p>“Happiness is a quiet afternoon, a little patch of sunshine, and nowhere else you need to be.”</p></section>
+</main>
+<footer>Made with care in the Little Meadow · A rabbit-loving corner of the web</footer>
+</body>
+</html>
